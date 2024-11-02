@@ -14,8 +14,9 @@ select * from products;
 SELECT DISTINCT category FROM products; 
 ![1000037981](https://github.com/user-attachments/assets/bcca802b-114a-492c-8dd0-cc1ed3122e8e)
 
-# Group by
+# Order by
 SELECT * FROM products ORDER BY category ASC;
+
 ![1000037983](https://github.com/user-attachments/assets/e24b90c2-e6c2-4080-8262-f47de03b5bd9)
 
 # Explanation 

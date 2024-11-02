@@ -12,6 +12,7 @@ select * from products;
 
 # Distinct
 SELECT DISTINCT category FROM products; 
+
 ![1000037981](https://github.com/user-attachments/assets/bcca802b-114a-492c-8dd0-cc1ed3122e8e)
 
 # Order by
